@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Aarón 2.0</title>
+
+</head>
+
+<body>
+
+<h1>🤖 Aarón 2.0</h1>
+
+<p>Escribe algo y te ayudaré</p>
+
+<textarea id="pregunta" rows="6" cols="40"></textarea>
+
+<br><br>
+
+<button onclick="responder()">Preguntar</button>
+
+<h2>Respuesta</h2>
+
+<p id="respuesta"></p>
+
+<script>
+
+function responder(){
+
+let texto = document.getElementById("pregunta").value
+
+let respuesta = "Aarón 2.0 piensa sobre: " + texto
+
+document.getElementById("respuesta").innerText = respuesta
+
+}
+
+</script>
+
+</body>
+
+</html>
